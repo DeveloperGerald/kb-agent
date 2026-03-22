@@ -1,0 +1,18 @@
+{
+  "leave": {
+    "title": "请假规则（示例）",
+    "annual_leave_max_days": 15,
+    "effective_from": "2024-01-01",
+    "approval": {
+      "within_3_days": "直属主管",
+      "over_3_days": "部门负责人"
+    },
+    "notes": "具体以公司正式发文为准；此处为演示用结构化规则。"
+  },
+  "expense": {
+    "title": "报销门槛（示例）",
+    "single_receipt_min_amount": 50,
+    "currency": "CNY",
+    "effective_from": "2024-06-01"
+  }
+}

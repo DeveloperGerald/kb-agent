@@ -1,0 +1,13 @@
+# Python >= 3.11
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic-settings>=2.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langchain-chroma>=1.0
+langchain-text-splitters>=1.0
+langgraph>=1.0
+chromadb>=0.5
+mcp>=1.0
+langchain-mcp-adapters>=0.2
